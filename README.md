@@ -1,4 +1,4 @@
-# Mako Labs
+# USER DB
 
 A Python project for database operations and utilities.
 
