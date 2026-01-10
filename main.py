@@ -13,29 +13,26 @@ def main():
         try:
             choice = int(input("Enter your choice: "))
             if (choice == 1):
-                uid = int(input("Enter user id:"))
-                name = input("Enter name")
-                phone = input("Enter number")
-                db.insert_user(uid, name, phone)
                 # insert user
-                pass
+                uid = int(input("Enter user id: "))
+                name = input("Enter name: ")
+                phone = input("Enter number: ")
+                db.insert_user(uid, name, phone)
+
             elif choice == 2:
                 # display user
                 db.fetch_all()
-                pass
 
             elif choice == 3:
                 # delete user
                 uid = int(input("Enter user id to delete:"))
                 db.delete_user(uid)
-                pass
             elif choice == 4:
                 # update user
-                uid = int(input("Enter user id:"))
-                name = input("Enter new name")
-                phone = input("Enter new number")
+                uid = int(input("Enter user id: "))
+                name = input("Enter new name: ")
+                phone = input("Enter new number: ")
                 db.update_user(uid, name, phone)
-                pass
             elif choice == 5:
                 # exit program
                 print("Exiting program...")
